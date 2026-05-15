@@ -76,7 +76,7 @@ app/
 
 ## APK Download
 
-[Download APK](https://drive.google.com/file/d/19aujM_QNRmS9f_Yn6biANGU1xHIG2Nw0/view?usp=drive_link)
+[Download APK](https://drive.google.com/file/d/19aujM_QNRmS9f_Yn6biANGU1xHlG2Nw0/view?usp=drive_link)
 
 ## Future Enhancements
 
